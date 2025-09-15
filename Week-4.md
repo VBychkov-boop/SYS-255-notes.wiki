@@ -14,7 +14,7 @@ Life without DHCP
 4. DHCP: "You've got it!" (ACK, accepted transaction) Assigns the IP to the broadcast.
 DHCP Manages its own communication.
 
-### Other keywords re: DHCP## 
+### Other keywords re: DHCP
 **Scope**
 - Range of IPs a DHCP server can lease out
 _Lease_
@@ -27,7 +27,7 @@ _Lease_
  - Network settings/options
 
 
-## DHCP Lab## 
+## DHCP Lab
 - Install and configure the DHCP server on dhcp01
 - Re-configure wks01 to be a DHCP client
 - Analyze DHCP messages on the dhcp01
