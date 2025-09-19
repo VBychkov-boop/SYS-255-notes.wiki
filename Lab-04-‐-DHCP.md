@@ -33,3 +33,7 @@ Type in this code very carefully
 Dont forget to open with { and close } when inputting all the information regarding subnetting and IP information. 
 <img width="632" height="255" alt="image" src="https://github.com/user-attachments/assets/dcbab596-2ab0-4820-a3f8-d1594593f40b" />
 
+
+```bash
+to leave insert mode, i can press exit or shift :   
+```
