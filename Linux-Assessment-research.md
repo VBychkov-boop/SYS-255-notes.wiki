@@ -79,6 +79,7 @@ http://<your-server-ip>/admin
 
 My references: 
 https://github.com/getgrav/grav?tab=readme-ov-file
+https://learn.getgrav.org/17
 
 
 
