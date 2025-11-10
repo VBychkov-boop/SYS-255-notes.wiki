@@ -1,6 +1,10 @@
-Linux Assessment Research
+# Linux Assessment Research
 
-For this lab i'll be using Ghost On Apache.
+
+To join AD FOLLOW THIS:
+https://github.com/VBychkov-boop/SYS-255-notes/wiki/Linux-Domain
+
+## For this lab i'll be using Ghost On Apache.
 
 ## System Setup
 
