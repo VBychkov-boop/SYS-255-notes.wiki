@@ -50,8 +50,11 @@ foreach ($server in $servers) {
 Then run script again and you're able to see ping results.
 <img width="865" height="206" alt="image" src="https://github.com/user-attachments/assets/28e21eb1-04de-474f-87f3-5cc11312ac7a" />
 
+Enable Remote PowerShell
 
+- In order to be remote on Powershell (similar to Linux), you have to run `Enable-PSRemoting -Force` In Admin mode. After doing this, you can see the remote session from ad to wks. 
 
+<img width="782" height="496" alt="image" src="https://github.com/user-attachments/assets/0f563d90-4990-4244-ab87-05146d62592c" />
 
 
 
