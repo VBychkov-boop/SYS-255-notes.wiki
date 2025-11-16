@@ -49,7 +49,6 @@ foreach ($server in $servers) {
 
 Then run script again and you're able to see ping results.
 <img width="865" height="206" alt="image" src="https://github.com/user-attachments/assets/28e21eb1-04de-474f-87f3-5cc11312ac7a" />
-## Parameters
 
 
 
