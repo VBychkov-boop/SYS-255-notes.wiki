@@ -107,3 +107,10 @@ You can creat a new user for wordpress, however I (in article) will be using the
 **Step 10: Accessing the Website**
 - Access the admin panel using loclahost/wordpress/wp-admin
 - You can access the website using <server-ip>/wordpress
+
+
+https://www.upguard.com/blog/10-steps-for-improving-iis-security
+Securing and Hardening IIS 
+
+
+
