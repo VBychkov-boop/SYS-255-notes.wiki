@@ -60,6 +60,8 @@ _A) Handler Mapping_
 _B) Default Document:_
  - Click on the Default Documents option.
  - Add default.php and index.php
+
+
 **Step 6: Create and configure the IIS Application pool**
 _A) Creating new application Pool_
 - Right click on the "Applications Pools"
